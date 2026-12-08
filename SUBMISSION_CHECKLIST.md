@@ -6,21 +6,12 @@ Listing: https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-d
 
 ## ⬜ Still to do — Diaz (manual steps only)
 
-1. **Create the public GitHub repo and push this project.**
-   - Create an empty public repo (e.g. `tailcheck`) under `github.com/hawdiias`.
-   - Push the contents of this folder (`~/workspace/tailcheck/`). The
-     `.gitignore` already excludes `.venv/`, `.env`, caches and stray
-     run memos — **no API key exists anywhere in the repo** (verified by
-     scan, 2026-12-08). Do NOT add any `.env` file with a real key.
-   - Sanity-check after pushing: open the repo page and confirm the
-     README renders with the 4 screenshots and that `docs/demo.mp4`
-     is present.
-2. **Upload the demo video** (`docs/demo.mp4`, ~75 s, 1920×1080, under
+1. **Upload the demo video** (`docs/demo.mp4`, ~75 s, 1920×1080, under
    the 3-minute limit) to YouTube, Loom, or X, and copy the link.
-3. **Submit on Superteam Earn** before the deadline, on the listing
+2. **Submit on Superteam Earn** before the deadline, on the listing
    above, AI Agents track, with:
-   - GitHub repo URL (step 1)
-   - Demo video link (step 2)
+   - GitHub repo URL: https://github.com/Hawdiias/tailcheck
+   - Demo video link (step 1)
    - Superteam profile: https://superteam.fun/earn/t/hawdiias
    - Short description (from the README intro): *TailCheck is a Solana
      token due-diligence agent — give it a mint address and it produces
@@ -33,6 +24,9 @@ Listing: https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-d
 
 ## ✅ Already done
 
+- [x] Public GitHub repo created and pushed (2026-12-08):
+      https://github.com/Hawdiias/tailcheck — README, docs (4
+      screenshots + demo.mp4), examples, source and tests all present.
 - [x] Superteam Earn profile created (@hawdiias); CoinGecko Analyst
       access form submitted (12 Dec form deadline met early, 8 Dec);
       Analyst key received and stored in the secure vault — never in
