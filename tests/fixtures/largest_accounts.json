@@ -1,0 +1,151 @@
+{
+ "jsonrpc": "2.0",
+ "result": {
+  "context": {
+   "slot": 1
+  },
+  "value": [
+   {
+    "address": "FixtureAccount00xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "90000000000000000",
+    "decimals": 5,
+    "uiAmount": 900000000000.0,
+    "uiAmountString": "900000000000.0"
+   },
+   {
+    "address": "FixtureAccount01xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "45000000000000000",
+    "decimals": 5,
+    "uiAmount": 450000000000.0,
+    "uiAmountString": "450000000000.0"
+   },
+   {
+    "address": "FixtureAccount02xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "30000000000000000",
+    "decimals": 5,
+    "uiAmount": 300000000000.0,
+    "uiAmountString": "300000000000.0"
+   },
+   {
+    "address": "FixtureAccount03xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "21000000000000000",
+    "decimals": 5,
+    "uiAmount": 210000000000.0,
+    "uiAmountString": "210000000000.0"
+   },
+   {
+    "address": "FixtureAccount04xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "18000000000000000",
+    "decimals": 5,
+    "uiAmount": 180000000000.0,
+    "uiAmountString": "180000000000.0"
+   },
+   {
+    "address": "FixtureAccount05xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "15000000000000000",
+    "decimals": 5,
+    "uiAmount": 150000000000.0,
+    "uiAmountString": "150000000000.0"
+   },
+   {
+    "address": "FixtureAccount06xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "12000000000000000",
+    "decimals": 5,
+    "uiAmount": 120000000000.0,
+    "uiAmountString": "120000000000.0"
+   },
+   {
+    "address": "FixtureAccount07xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "11000000000000000",
+    "decimals": 5,
+    "uiAmount": 110000000000.0,
+    "uiAmountString": "110000000000.0"
+   },
+   {
+    "address": "FixtureAccount08xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "9500000000000000",
+    "decimals": 5,
+    "uiAmount": 95000000000.0,
+    "uiAmountString": "95000000000.0"
+   },
+   {
+    "address": "FixtureAccount09xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "8000000000000000",
+    "decimals": 5,
+    "uiAmount": 80000000000.0,
+    "uiAmountString": "80000000000.0"
+   },
+   {
+    "address": "FixtureAccount10xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "5000000000000000",
+    "decimals": 5,
+    "uiAmount": 50000000000.0,
+    "uiAmountString": "50000000000.0"
+   },
+   {
+    "address": "FixtureAccount11xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "5000000000000000",
+    "decimals": 5,
+    "uiAmount": 50000000000.0,
+    "uiAmountString": "50000000000.0"
+   },
+   {
+    "address": "FixtureAccount12xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "5000000000000000",
+    "decimals": 5,
+    "uiAmount": 50000000000.0,
+    "uiAmountString": "50000000000.0"
+   },
+   {
+    "address": "FixtureAccount13xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "5000000000000000",
+    "decimals": 5,
+    "uiAmount": 50000000000.0,
+    "uiAmountString": "50000000000.0"
+   },
+   {
+    "address": "FixtureAccount14xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "5000000000000000",
+    "decimals": 5,
+    "uiAmount": 50000000000.0,
+    "uiAmountString": "50000000000.0"
+   },
+   {
+    "address": "FixtureAccount15xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "5000000000000000",
+    "decimals": 5,
+    "uiAmount": 50000000000.0,
+    "uiAmountString": "50000000000.0"
+   },
+   {
+    "address": "FixtureAccount16xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "5000000000000000",
+    "decimals": 5,
+    "uiAmount": 50000000000.0,
+    "uiAmountString": "50000000000.0"
+   },
+   {
+    "address": "FixtureAccount17xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "5000000000000000",
+    "decimals": 5,
+    "uiAmount": 50000000000.0,
+    "uiAmountString": "50000000000.0"
+   },
+   {
+    "address": "FixtureAccount18xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "5000000000000000",
+    "decimals": 5,
+    "uiAmount": 50000000000.0,
+    "uiAmountString": "50000000000.0"
+   },
+   {
+    "address": "FixtureAccount19xxxxxxxxxxxxxxxxxxxxxxxxx",
+    "amount": "5000000000000000",
+    "decimals": 5,
+    "uiAmount": 50000000000.0,
+    "uiAmountString": "50000000000.0"
+   }
+  ]
+ },
+ "id": 1
+}

@@ -1,0 +1,103 @@
+# TailCheck Due-Diligence Memo — RAWdex (RAW)
+
+- **Mint address:** `5mPis3rYR238JRTjfjxxqWXpg8KeK1DmXw9KaoATHhqU`
+- **Generated:** 2026-12-08T01:19:44Z
+- **Market data provider:** CoinGecko API (Analyst plan, via Muse connector custom.coingecko)
+- **Solana RPC:** https://api.mainnet-beta.solana.com
+
+## Verdict
+
+**HIGH RISK** — RAWdex carries 2 high-severity red flag(s) and 3 medium-severity concern(s): extreme holder concentration; single dominant holder. On the positive side: Mint authority is revoked — supply cannot be inflated by minting. No freeze authority — nobody can freeze holder accounts. This is a data summary, not investment advice — verify the project, team and contracts independently before any decision.
+
+## 1. Token identity
+
+- **Name / symbol:** RAWdex (RAW) [S1]
+- **Decimals:** 6 [S1]
+- **Total supply (API):** 93,071,975 RAW [S1]
+- **Logo:** https://assets.geckoterminal.com/0ocbyb81p3q0lu2gxl00hl3uzcqu
+- **Links:** [website](https://linktr.ee/rawdex) · [Telegram](https://t.me/RAWdex_Official) [S2]
+- **GeckoTerminal score:** 22/100 [S2]
+
+## 2. Market snapshot
+
+- **Price:** $0.000002687613 [S1]
+- **24h change:** +36.21% [S3]
+- **Market cap:** n/a [S1]
+- **Fully diluted valuation:** $250 [S1]
+- **Total liquidity (all tracked pools):** n/a [S1]
+- **24h volume (all tracked pools):** n/a [S1]
+
+**Top pool:** RAW / SOL on raydium [S3]
+- **Pool address:** `BzXcKzHZauL8PbFvPaHSYAMZK74epJ4eZtZXuGCHBb3H`
+- **Pool liquidity:** $110 [S3]
+- **Pool 24h volume:** $6 [S3]
+- **Pool 24h transactions:** 7 buys / 0 sells [S3]
+- **Pool created:** 2026-12-08 [S3]
+
+## 3. Price history (daily OHLCV, top pool)
+
+- **Window:** 1 days [S4]
+- **Change over window:** +0.00% ($0.000002687613 → $0.000002687613) [S4]
+- **Window high / low:** $0.000002687613 / $0.000001187734 [S4]
+- **Average daily volume:** $19 [S4]
+- **Widest daily range:** 126.3% of open [S4]
+
+| Date | Close | Volume (USD) |
+|---|---|---|
+| 2026-12-08 | $0.000002687613 | $19 |
+
+## 4. On-chain mint inspection (Solana RPC)
+
+- **Mint authority:** none (revoked) [S6]
+- **Freeze authority:** none [S6]
+- **Supply from mint account:** 93,071,975 RAW (raw 93,071,975,000,000, 6 decimals) [S6]
+- **Token program:** `TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb` [S6]
+
+## 5. Holder concentration
+
+- **Accounts sampled:** 1 largest token accounts [S7]
+- **Top 1 account:** 100.00% of supply [S7]
+- **Top 5 accounts:** 100.00% of supply [S7]
+- **Top 10 accounts:** 100.00% of supply [S7]
+- **Top 20 accounts:** 100.00% of supply [S7]
+
+_Note: the largest token accounts include liquidity-pool vaults and exchange wallets, so concentration is an upper bound on individual holder control._
+
+## 6. Recent trade activity (top pool)
+
+- **Trades sampled:** 13 most recent [S5]
+- **Buys / sells:** 13 / 0 [S5]
+- **Sampled volume:** $19 [S5]
+- **Largest single trade:** $6 [S5]
+- **Most recent trade:** 2026-12-08 01:18 UTC [S5]
+
+## 7. Risk flags
+
+- **🔴 HIGH — Extreme holder concentration.** The 10 largest token accounts hold 100.0% of supply (threshold: 50%). A few accounts can move or crash the market.
+- **🔴 HIGH — Single dominant holder.** The single largest token account holds 100.0% of supply (threshold: 20%). Note: the largest accounts can include liquidity-pool and exchange vaults.
+- **🟠 MEDIUM — High 24h volatility.** Price moved +36.2% in 24h (threshold: ±25%).
+- **🟠 MEDIUM — Violent intraday swings in the last month.** The widest daily candle spanned 126% of its open (threshold: 60%).
+- **🟠 MEDIUM — Micro-cap token.** Market cap / FDV is only $250 (threshold: $100,000) — prices are easy to manipulate at this size.
+
+**Positives:**
+- ✅ Mint authority is revoked — supply cannot be inflated by minting.
+- ✅ No freeze authority — nobody can freeze holder accounts.
+
+## Data gaps
+
+- Largest token accounts could not be read: Solana RPC getTokenLargestAccounts failed after retries (HTTP 429). The public cluster API rate-limits this method — set SOLANA_RPC_URL to an endpoint with a higher limit.
+
+## Sources
+
+| ID | Source | Endpoint | Fetched (UTC) |
+|---|---|---|---|
+| S1 | Token market data | `GET /networks/solana/tokens/5mPis3rYR238JRTjfjxxqWXpg8KeK1DmXw9KaoATHhqU` | 2026-12-08T01:18:19Z |
+| S2 | Token info | `GET /networks/solana/tokens/5mPis3rYR238JRTjfjxxqWXpg8KeK1DmXw9KaoATHhqU/info` | 2026-12-08T01:18:20Z |
+| S3 | Top liquidity pools | `GET /networks/solana/tokens/5mPis3rYR238JRTjfjxxqWXpg8KeK1DmXw9KaoATHhqU/pools` | 2026-12-08T01:18:21Z |
+| S4 | Pool OHLCV (daily) | `GET /networks/solana/pools/BzXcKzHZauL8PbFvPaHSYAMZK74epJ4eZtZXuGCHBb3H/ohlcv/day` | 2026-12-08T01:18:22Z |
+| S5 | Recent pool trades | `GET /networks/solana/pools/BzXcKzHZauL8PbFvPaHSYAMZK74epJ4eZtZXuGCHBb3H/trades` | 2026-12-08T01:18:23Z |
+| S6 | Solana mint account | `RPC getAccountInfo(5mPis3rYR238JRTjfjxxqWXpg8KeK1DmXw9KaoATHhqU)` | 2026-12-08T01:18:24Z |
+| S7 | Top holders (API) | `GET /networks/solana/tokens/5mPis3rYR238JRTjfjxxqWXpg8KeK1DmXw9KaoATHhqU/top_holders` | 2026-12-08T01:19:44Z |
+
+---
+_Generated by TailCheck. Market data: CoinGecko API / GeckoTerminal. On-chain data: Solana JSON-RPC. This memo is a research aid, not financial advice._
