@@ -6,11 +6,8 @@ Listing: https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-d
 
 ## ⬜ Still to do — Diaz (manual steps only)
 
-1. **Submit on Superteam Earn** before the deadline, on the listing
-   above, AI Agents track, with:
-   - GitHub repo URL: https://github.com/Hawdiias/tailcheck
-   - Demo video link: https://x.com/HawDias16/status/2130112003570352202
-   - Superteam profile: https://superteam.fun/earn/t/hawdiias
+- Nothing. **Submitted 2026-12-08** (a week before the deadline).
+  Winners are announced 2026-12-22 per the listing's prize terms.
    - Short description (from the README intro): *TailCheck is a Solana
      token due-diligence agent — give it a mint address and it produces
      an auditable memo in which every figure cites the exact CoinGecko
@@ -22,6 +19,9 @@ Listing: https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-d
 
 ## ✅ Already done
 
+- [x] **Submitted on Superteam Earn** (2026-12-08, "Submission created
+      successfully") — AI Agents track, repo + demo + pitch + CoinGecko /
+      Solana role answers filed under the @hawdiias profile.
 - [x] Demo video posted on X (2026-12-08, 75.2 s, verified live):
       https://x.com/HawDias16/status/2130112003570352202
 - [x] Public GitHub repo created and pushed (2026-12-08):
